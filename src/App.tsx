@@ -125,6 +125,7 @@ function App() {
       <Toaster richColors position="top-right" /> {/* Sonner Toaster */}
       <div className="w-full max-w-2xl bg-gray-800 p-8 rounded-lg shadow-xl border border-gray-700">
         <h1 className="text-4xl font-bold text-center text-teal-300 mb-6">Exoplanet Predictor</h1>
+        <h2 className="text-xl font-bold text-center text-teal-100 mb-6">Beware that the backend is hosted on a free plan and may take a while to respond. (Up to 60 seconds for first request)</h2>
         <p className="text-center text-gray-400 mb-8">
           Enter the parameters below to predict if a celestial body is an exoplanet.
         </p>
